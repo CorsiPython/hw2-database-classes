@@ -1,4 +1,3 @@
-````markdown
 # Classwork 2: Gestore di un'Agenzia Immobiliare con OOP e Database
 
 Questo repository è il punto di partenza per l'homework "Gestore Agenzia Immobiliare con OOP e Database".
@@ -327,9 +326,6 @@ A: Esegui `uv run pytest` nella directory `hw2-database-classes`. Vedrai quali t
 **Q: Devo gestire le eccezioni?**  
 A: Per questo esercizio, non è richiesta gestione esplicita delle eccezioni, tranne per garantire che operazioni su entità inesistenti non causino crash.
 
-**Q: Posso usare un ORM come SQLAlchemy?**  
-A: No, l'esercizio richiede l'uso diretto di SQLite con il modulo `sqlite3` per comprendere i concetti di base di SQL.
-
 ---
 
 ## Valutazione
@@ -347,5 +343,3 @@ La soluzione è considerata corretta se:
 ---
 
 Buon lavoro! 💪 Se hai domande, controlla i test per capire esattamente cosa è richiesto.
-
-````
